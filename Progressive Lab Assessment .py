@@ -44,6 +44,32 @@ Factorial: 24
 #An online shopping company wants to use Machine Learning to analyse product information. As a Python developer, you are assigned to develop models that predict product prices and identify product categories based on available product data.
 #Perform the following tasks:
 #1. Create a Python program using a real-world AI application (such as product recommendations or voice-based shopping assistance) and demonstrate its working using a simple input and output 
+# AI-Based Product Recommendation System
+
+products = {
+    "mobile": ["Samsung Phone", "iPhone", "OnePlus Phone"],
+    "laptop": ["HP Laptop", "Dell Laptop", "Lenovo Laptop"],
+    "shoes": ["Nike Shoes", "Adidas Shoes", "Puma Shoes"]
+}
+# User input
+choice = input("What product do you want? ")
+
+# Recommendation
+if choice.lower() in products:
+    print("Recommended Products:")
+    for item in products[choice.lower()]:
+        print(item)
+else:
+    print("Sorry! No products available.")
+#output:
+What product do you want? mobile
+Recommended Products:
+Samsung Phone
+iPhone
+OnePlus Phone
+What product do you want? iphone
+Sorry! No products available.
+
 #2. Create a Pandas DataFrame containing the following dataset and identify the input and output variables.
 #Product size (inches)	Weight (kg)	Price (₹)
 10	1.2	1200
