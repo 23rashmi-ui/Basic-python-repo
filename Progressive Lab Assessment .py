@@ -39,5 +39,31 @@ Power: 32.0
 print("Factorial:", m.factorial(4))
 #output:
 Factorial: 24
+#Problem Statement 
+#Scenario: Online Shopping – Product Price Prediction and Product Category Identification
+#An online shopping company wants to use Machine Learning to analyse product information. As a Python developer, you are assigned to develop models that predict product prices and identify product categories based on available product data.
+#Perform the following tasks:
+#1. Create a Python program using a real-world AI application (such as product recommendations or voice-based shopping assistance) and demonstrate its working using a simple input and output 
+#2. Create a Pandas DataFrame containing the following dataset and identify the input and output variables.
+#Product size (inches)	Weight (kg)	Price (₹)
+10	1.2	1200
+12	1.5	1500
+14	1.8	1800
+16	2.0	2100
+18	2.3	2400
+20	2.5	2700
+22	2.8	3000
+#3. Implement a Linear Regression model using the dataset, train it and predict the price of a product having a size of 15 inches and weight of 1.9 kg.
+#4. Create a Pandas DataFrame containing product details with product weight and surface type (1 = Smooth, 0 = Rough) to distinguish between two product categories (Glass Bottle and Plastic Bottle).
+#Weight (g)	Surface type	Category
+500	1	Glass Bottle
+550	1	Glass Bottle
+600	1	Glass Bottle
+650	1	Glass Bottle
+100	0	Plastic Bottle
+150	0	Plastic Bottle
+200	0	Plastic Bottle
+250	0	Plastic Bottle
+#5. Implement a Decision Tree Classification model using the dataset and predict the category of new products having weights 520 g, 180 g and 620 g with surface types 1, 0 and 1 respectively.
 
 
